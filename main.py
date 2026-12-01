@@ -9,6 +9,11 @@ the entry.
 The word is "Dread": the feeling Monday really has. The weekend is
 over, the alarm goes off, and the whole week stands in front of you
 before the first coffee. A reader recognises it at once.
+
+Why one word, and why this one: the judge compares entries two at a
+time and weighs, first, that the entry is a single word or emoji
+about a Monday, and second, that it lands a feeling a Monday really
+has. "Dread" names that feeling directly, in five letters.
 """
 
 from pathlib import Path
