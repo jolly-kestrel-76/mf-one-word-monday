@@ -24,6 +24,8 @@ def main() -> None:
         raise SystemExit("entry must be 1-16 characters long")
     if not text.strip():
         raise SystemExit("entry must not be only whitespace")
+    if len(text.split()) != 1:
+        raise SystemExit("entry must be exactly one word or one emoji")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(text, encoding="utf-8")
     print(text)
